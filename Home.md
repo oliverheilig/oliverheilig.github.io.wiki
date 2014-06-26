@@ -18,24 +18,15 @@ My list of code snippets useful when writing (geo)graphical applications in C#. 
 
 I've written the code to run directly in the browser using <a href="http://jsil.org/">JSIL</a>. You can extract the essential lines in your project. It should work for .NET, Mono, Silverlight, WinRT and Windows Phone. I've included the base types needed (Point, Rect) into the snippet. You can replace them with the appropriate type of the framework you are using.
 
-            <p>For example: If you use the line simplification for WPF lines,
-            you can take the <a href=
-            "http://msdn.microsoft.com/library/system.windows.point.aspx">System.Windows.Point</a>.
-            If you use it for WCF Spatial Library, you can take the <a href=
-            "http://msdn.microsoft.com/library/system.spatial.geometrypoint.aspx">
-            System.Spatial.GeometryPoint</a>.</p>
+For example: If you use the line simplification for WPF lines, you can take the <a href="http://msdn.microsoft.com/library/system.windows.point.aspx">System.Windows.Point</a>. If you use it for WCF Spatial Library, you can take the <a href="http://msdn.microsoft.com/library/system.spatial.geometrypoint.aspx"> System.Spatial.GeometryPoint</a>.<
 
-            <h4>Check whether a point is in range of a line string</h4>
+##Check whether a point is in range of a line string
 
-            <p>You can use this snippet for geo-fencing or for UI-hit-testing.
-            For a given polyline you can check if the distance of a point to
-            the line string is not greater than a certain value.</p>
+You can use this snippet for geo-fencing or for UI-hit-testing. For a given polyline you can check if the distance of a point to the line string is not greater than a certain value.
 
-            <p><a href="https://gist.github.com/oliverheilig/7030577">Source
-            Code</a> / <a href="http://jsil.org/try/#7030577">Try it in
-            JSIL</a></p>
+<a href="https://gist.github.com/oliverheilig/7030577">Source Code</a> / <a href="http://jsil.org/try/#7030577">Try it in JSIL</a></p>
 
-            <h4>Check whether a point is contained in a polygon</h4>
+##Check whether a point is contained in a polygon
 
             <p>You can use this snippet for geo-fencing or UI-hit-testing.
             Works for all polygons, even for OGC-invalid ones, corresponding to
