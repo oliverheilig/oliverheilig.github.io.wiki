@@ -4,3 +4,6 @@ This site contains a selection of projects and code snippets i maintain on publi
 * [CodePlex](http://www.codeplex.com/site/users/view/HoytPollard) - my projects on CodePlex, Microsoft-centric.
 * [GitHub](https://github.com/oliverheilig) - my projects on GitHub, the cool stuff :)
 * [Blog](http://devblog.ptvgroup.com/author/oliverheilig/) - my code samples on the developer blog of my company.
+
+#Projects
+*[SCSF for Visual Studio 2012 and 2013](http://scsf2012.codeplex.com/) - a port of Microsoft's abandoned "Smart Client Software Factory" to the current VS releases.
