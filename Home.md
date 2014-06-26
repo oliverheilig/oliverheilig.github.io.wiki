@@ -3,3 +3,4 @@ This site contains a selection of projects and code snippets i maintain on publi
 #Repositories
 * [CodePlex](http://www.codeplex.com/site/users/view/HoytPollard) - my projects on CodePlex, Microsoft-centric.
 * [GitHub](https://github.com/oliverheilig) - my projects on GitHub, the cool stuff :)
+* [Blog](http://devblog.ptvgroup.com/author/oliverheilig/) - my code samples on the developer blog of my company.
