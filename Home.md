@@ -12,6 +12,9 @@ This site contains a selection of projects and code snippets i maintain on publi
 * [LeafletPano](https://github.com/oliverheilig/LeafletPan) -a simple tile generator to slice large images into small tiles that can be rendered on mobile devices. You can watch some demo images [here](http://www.linda-carolina-heilig-photography.de/panoramas/).
 * [LindasWorldQuiz](https://github.com/oliverheilig/LindasWorldQuiz) - some geographic mini-games i coded for fun (and to check the rendering-limits for mobile browsers). You can play it [here](http://oliverheilig.github.io/LindasWorldQuiz/).
 
+##Tutorials
+* [SpatialTutorial](https://github.com/oliverheilig/SpatialTutorial) - A tutorial that shows some practices to visualize, analyze and manipulate spatial data with PTV xServer and Leaflet
+
 ##C# Snippets
 
 My list of code snippets useful when writing (geo)graphical applications in C#. Of course there are many powerful .NET libraries which handle these problems. But sometimes it is easier to just include some lines of code.
