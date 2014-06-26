@@ -1,4 +1,5 @@
 This site contains a selection of projects and code snippets i maintain on public repositiories. This is not intended to be some kind of "official"  site but rather a starting hub for myself. The projects listed havd no common topic, but they're all somehow related to mapping/GIS or line-of-business applications.
 
 #Repositories
-[CodePlex](http://www.codeplex.com/site/users/view/HoytPollard)
+* [CodePlex](http://www.codeplex.com/site/users/view/HoytPollard) - my projects on CodePlex, Microsoft-centric.
+* [GitHub](https://github.com/oliverheilig) - my projects on GitHub, the cool stuff :)
