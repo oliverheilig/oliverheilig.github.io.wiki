@@ -46,24 +46,13 @@ Clips a line string against a given rectangle. Based on the well known <a href="
 
 ###Calculate the distance between points on a Mercator Map
 
-            <p>Calcluate the airline distance based on mercator distance. This
-            approximation formula is sufficiently accurate for our needs for
-            distances of up to 600 km and 80° latitude (the error is never more
-            than 5% even for extreme values).</p>
+Calcluate the airline distance based on mercator distance. This approximation formula is sufficiently accurate for our needs for distances of up to 600 km and 80° latitude (the error is never more than 5% even for extreme values).
 
-            <p><a href="https://gist.github.com/oliverheilig/7027256">Source
-            Code</a> / <a href="http://jsil.org/try/#7027256">Try it in
-            JSIL</a></p>
+<a href="https://gist.github.com/oliverheilig/7027256">Source Code</a> / <a href="http://jsil.org/try/#7027256">Try it in JSIL</a>
 
-            <h4>Convert between "Coordinate Formats"</h4>
+####Convert between "Coordinate Formats"
 
-            <p>This snippet contains methods to transform between geographic
-            (WGS84) coordinates and projected (Mercator) coordinates. Also
-            contains methods to transform between the various representations
-            of these formats used by <a href=
-            "http://xserver.ptvgroup.com/en-uk/home/">PTV</a> components.</p>
+This snippet contains methods to transform between geographic (WGS84) coordinates and projected (Mercator) coordinates. Also contains methods to transform between the various representations of these formats used by <a href="http://xserver.ptvgroup.com/en-uk/home/">PTV</a> components.
 
-            <p><a href="https://gist.github.com/oliverheilig/7029947">Source
-            Code</a> / <a href="http://jsil.org/try/#7029947">Try it in
-            JSIL</a></p>
+<a href="https://gist.github.com/oliverheilig/7029947">Source Code</a> / <a href="http://jsil.org/try/#7029947">Try it in JSIL</a>
 
