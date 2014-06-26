@@ -8,4 +8,4 @@ This site contains a selection of projects and code snippets i maintain on publi
 #Projects
 * [SCSF for Visual Studio 2012 and 2013](http://scsf2012.codeplex.com/) - a port of Microsoft's abandoned "Smart Client Software Factory" to the current VS releases.
 * [xServer .NET bin](https://github.com/oliverheilig/xservernet-bin) - A collection of samples for PTV xServer .NET that are (currently) not included in the SDK.
-* [Leaflet.NonTiledLayer](https://github.com/oliverheilig/Leaflet.NonTiledLayer) - a Leaflet layer for non-tiled overlays. You can test it [here])(http://oliverheilig.github.io/Leaflet.NonTiledLayer/NonTiledDemo.html).
+* [Leaflet.NonTiledLayer](https://github.com/oliverheilig/Leaflet.NonTiledLayer) - a Leaflet layer for non-tiled overlays. You can test it [here](http://oliverheilig.github.io/Leaflet.NonTiledLayer/NonTiledDemo.html).
