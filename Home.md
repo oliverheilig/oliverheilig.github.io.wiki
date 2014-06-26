@@ -12,19 +12,11 @@ This site contains a selection of projects and code snippets i maintain on publi
 * [LeafletPano](https://github.com/oliverheilig/LeafletPan) -a simple tile generator to slice large images into small tiles that can be rendered on mobile devices. You can watch some demo images [here](http://www.linda-carolina-heilig-photography.de/panoramas/).
 * [LindasWorldQuiz](https://github.com/oliverheilig/LindasWorldQuiz) - some geographic mini-games i coded for fun (and to check the rendering-limits for mobile browsers). You can play it [here](http://oliverheilig.github.io/LindasWorldQuiz/).
 
-           <h3>C# Snippets</h3>
+#C# Snippets
 
-            <p>My list of code snippets useful when writing (geo)graphical
-            applications in C#. Of course there are many powerful .NET
-            libraries which handle these problems. But sometimes it is easier
-            to just include some lines of code.</p>
+My list of code snippets useful when writing (geo)graphical applications in C#. Of course there are many powerful .NET libraries which handle these problems. But sometimes it is easier to just include some lines of code.
 
-            <p>I've written the code to run directly in the browser using
-            <a href="http://jsil.org/">JSIL</a>. You can extract the essential
-            lines in your project. It should work for .NET, Mono, Silverlight,
-            WinRT and Windows Phone. I've included the base types needed
-            (Point, Rect) into the snippet. You can replace them with the
-            appropriate type of the framework you are using.</p>
+I've written the code to run directly in the browser using <a href="http://jsil.org/">JSIL</a>. You can extract the essential lines in your project. It should work for .NET, Mono, Silverlight, WinRT and Windows Phone. I've included the base types needed (Point, Rect) into the snippet. You can replace them with the appropriate type of the framework you are using.
 
             <p>For example: If you use the line simplification for WPF lines,
             you can take the <a href=
