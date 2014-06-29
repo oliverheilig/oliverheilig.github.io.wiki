@@ -13,7 +13,7 @@ This site contains a selection of projects and code snippets i maintain on publi
 * [LindasWorldQuiz](https://github.com/oliverheilig/LindasWorldQuiz) - some geographic mini-games i coded for fun (and to check the rendering-limits for mobile browsers). You can play it [here](http://oliverheilig.github.io/LindasWorldQuiz/).
 
 ##Tutorials
-* [SpatialTutorial](https://github.com/oliverheilig/SpatialTutorial) - A tutorial that shows some practices to visualize, analyze and manipulate spatial data with PTV xServer and Leaflet
+* [SpatialTutorial](https://github.com/oliverheilig/SpatialTutorial/wiki) - A tutorial that shows some practices to visualize, analyze and manipulate spatial data with PTV xServer and Leaflet
 
 ##C# Snippets
 
