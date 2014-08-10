@@ -8,7 +8,7 @@ This site contains a selection of projects and code snippets i maintain on publi
 ##Projects
 * [SCSF for Visual Studio 2012 and 2013](http://scsf2012.codeplex.com/) - a port of Microsoft's abandoned "Smart Client Software Factory" to the current VS releases.
 * [xServer .NET bin](https://github.com/oliverheilig/xservernet-bin) - A collection of samples for [PTV xServer .NET](http://xserverinternet.azurewebsites.net/xserver.net/) that are (currently) not included in the SDK.
-* [SilverMap](https://github.com/oliverheilig/SilverMap) - An interactive map control for Microsoft Silverlight.
+* [SilverMap](https://github.com/oliverheilig/SilverMap) - An interactive map control for Microsoft Silverlight. Play with it [here](http://80.146.239.139/SilverMap/SilverMapTestPage.aspx)
 * [Leaflet.NonTiledLayer](https://github.com/oliverheilig/Leaflet.NonTiledLayer) - a Leaflet layer for non-tiled overlays. You can test it [here](http://oliverheilig.github.io/Leaflet.NonTiledLayer/NonTiledDemo.html).
 * [LeafletPano](https://github.com/oliverheilig/LeafletPano) -a simple tile generator to slice large images into small tiles that can be rendered on mobile devices. You can watch some demo images [here](http://www.linda-carolina-heilig-photography.de/panoramas/).
 * [LindasWorldQuiz](https://github.com/oliverheilig/LindasWorldQuiz) - some geographic mini-games i coded for fun (and to check the rendering-limits for mobile browsers). You can play it [here](http://oliverheilig.github.io/LindasWorldQuiz/).
@@ -22,7 +22,7 @@ My list of code snippets useful when writing (geo)graphical applications in C#. 
 
 I've written the code to run directly in the browser using <a href="http://jsil.org/">JSIL</a>. You can extract the essential lines in your project. It should work for .NET, Mono, Silverlight, WinRT and Windows Phone. I've included the base types needed (Point, Rect) into the snippet. You can replace them with the appropriate type of the framework you are using.
 
-For example: If you use the line simplification for WPF lines, you can take the <a href="http://msdn.microsoft.com/library/system.windows.point.aspx">System.Windows.Point</a>. If you use it for WCF Spatial Library, you can take the <a href="http://msdn.microsoft.com/library/system.spatial.geometrypoint.aspx"> System.Spatial.GeometryPoint</a>.<
+For example: If you use the line simplification for WPF lines, you can take the <a href="http://msdn.microsoft.com/library/system.windows.point.aspx">System.Windows.Point</a>. If you use it for WCF Spatial Library, you can take the <a href="http://msdn.microsoft.com/library/system.spatial.geometrypoint.aspx"> System.Spatial.GeometryPoint</a>.
 
 ###Check whether a point is in range of a line string
 
