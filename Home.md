@@ -8,9 +8,9 @@ This site contains a selection of projects and code snippets i maintain on publi
 ##Projects
 * [SCSF for Visual Studio 2012 and 2013](http://scsf2012.codeplex.com/) - a port of Microsoft's abandoned "Smart Client Software Factory" to the current VS releases.
 * [xServer .NET bin](https://github.com/oliverheilig/xservernet-bin) - A collection of samples for [PTV xServer .NET](http://xserverinternet.azurewebsites.net/xserver.net/) that are (currently) not included in the SDK.
-* [SilverMap](https://github.com/oliverheilig/SilverMap) - An interactive map control for Microsoft Silverlight. Play with it [here](http://80.146.239.139/SilverMap/SilverMapTestPage.aspx)
+* [SilverMap](https://github.com/oliverheilig/SilverMap) - An interactive map control for Microsoft Silverlight. Play with it [here](http://80.146.239.139/SilverMap/SilverMapTestPage.aspx).
 * [Leaflet.NonTiledLayer](https://github.com/oliverheilig/Leaflet.NonTiledLayer) - a Leaflet layer for non-tiled overlays. You can test it [here](http://oliverheilig.github.io/Leaflet.NonTiledLayer/NonTiledDemo.html).
-* [LeafletPano](https://github.com/oliverheilig/LeafletPano) -a simple tile generator to slice large images into small tiles that can be rendered on mobile devices. You can watch some demo images [here](http://www.linda-carolina-heilig-photography.de/panoramas/).
+* [LeafletPano](https://github.com/oliverheilig/LeafletPano) - a simple tile generator to slice large images into small tiles that can be rendered on mobile devices. You can watch some demo images [here](http://www.linda-carolina-heilig-photography.de/panoramas/).
 * [LindasWorldQuiz](https://github.com/oliverheilig/LindasWorldQuiz) - some geographic mini-games i coded for fun (and to check the rendering-limits for mobile browsers). You can play it [here](http://oliverheilig.github.io/LindasWorldQuiz/).
 
 ##Tutorials
