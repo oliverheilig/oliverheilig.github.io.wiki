@@ -15,6 +15,7 @@ This site contains a selection of projects and code snippets i maintain on publi
 
 ##Tutorials
 * [SpatialTutorial](https://github.com/oliverheilig/SpatialTutorial/wiki) - A tutorial that shows some practices to visualize, analyze and manipulate spatial data with PTV xServer and Leaflet
+* [https://github.com/oliverheilig/PoiLocator](PoiLocator) - A tutorial that shows how to visualize and search points of interest with JavaScript and PTV xServer internet
 
 ##C# Snippets
 
@@ -110,7 +111,6 @@ Shows how to compare different map providers using a "swipe" layer. On the left-
 * <a href="http://80.146.239.139/VectorTest/ClientSideVector.html">Hoverable Regions</a>
 * <a href="http://80.146.239.139/VectorTest/LeafletSpatial.html">Clickable thematic regions from SQL Spatial</a>
 * <a href="http://80.146.239.139/CoverageDemo">Thematic regions with coverage</a>
-* <a href="http://80.146.239.139/VectorTest/poilocator/poilocator.html">Seraching on POIs by proximity or name</a>
 * <a href="http://80.146.239.139/ShapeTiles/Default.html">Shape Files on PTV ajax maps</a>
 * <a href="http://80.146.239.139/vectortest/osmbuildings.html">3D-Buildings</a>
 * <a href="http://80.146.239.139/vectortest/clientsidevector3d.html">3D-Charts</a>
