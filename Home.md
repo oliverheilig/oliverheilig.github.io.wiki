@@ -60,11 +60,21 @@ Calcluate the airline distance based on mercator distance. This approximation fo
 
 This snippet contains methods to transform between geographic (WGS84) coordinates and projected (Mercator) coordinates. Also contains methods to transform between the various representations of these formats used by <a href="http://xserver.ptvgroup.com/en-uk/home/">PTV</a> components.
 
-<a href="https://gist.github.com/oliverheilig/7029947">Source Code</a> / <a href="http://jsil.org/try/#7029947">Try it in JSIL</a>
+http://rextester.com/WGC52360
+
+##Java Snippets
+
+###Convert between "Coordinate Formats"
+
+http://rextester.com/QEY56375
 
 ##JS Snippets
 
 Some code snippets in JavaScript, running directly in JSFiddle/JSBin. The snippets show some practices for PTV xServers in combination with 3rd-party JS-libs (jQuery, OL, Leaflet)
+
+###Calculate scales for zoom Levels
+
+http://jsfiddle.net/oliverheilig/jzv3r21r/
 
 ###Accessing PTV xServer internet with the JSON API
 
