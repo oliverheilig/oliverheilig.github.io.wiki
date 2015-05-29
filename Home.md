@@ -26,37 +26,37 @@ I've written the code to run directly in the browser using <a href="http://jsil.
 
 For example: If you use the line simplification for WPF lines, you can take the <a href="http://msdn.microsoft.com/library/system.windows.point.aspx">System.Windows.Point</a>. If you use it for WCF Spatial Library, you can take the <a href="http://msdn.microsoft.com/library/system.spatial.geometrypoint.aspx"> System.Spatial.GeometryPoint</a>.
 
-###Check whether a point is in range of a line string
+####Check whether a point is in range of a line string
 
 You can use this snippet for geo-fencing or for UI-hit-testing. For a given polyline you can check if the distance of a point to the line string is not greater than a certain value.
 
 <a href="https://gist.github.com/oliverheilig/7030577">Source Code</a> / <a href="http://jsil.org/try/#7030577">Try it in JSIL</a>
 
-###Check whether a point is contained in a polygon
+####Check whether a point is contained in a polygon
 
 You can use this snippet for geo-fencing or UI-hit-testing. Works for all polygons, even for OGC-invalid ones, corresponding to the "fill mode" alternate.
 
 <a href="https://gist.github.com/oliverheilig/7031590">Source Code</a> / <a href="http://jsil.org/try/#7031590">Try it in  JSIL</a>
 
-###Douglas Peucker Line Simplification
+####Douglas Peucker Line Simplification
 
 Simplifies a line string for a given precision. Based on the well known <a href= "http://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm"> Douglas-Peucker algorithm</a>
 
 <a href="https://gist.github.com/oliverheilig/7716793">Source Code</a> / <a href="http://jsil.org/try/#7716793">Try it in JSIL</a>
 
-###Cohen Sutherland Line Clipping
+####Cohen Sutherland Line Clipping
 
 Clips a line string against a given rectangle. Based on the well known <a href="http://en.wikipedia.org/wiki/Cohen%E2%80%93Sutherland_algorithm">Cohen-Sutherland algorithm</a>
 
 <a href="https://gist.github.com/oliverheilig/7717256">Source Code</a> / <a href="http://jsil.org/try/#7717256">Try it in JSIL</a>
 
-###Calculate the distance between points on a Mercator Map
+####Calculate the distance between points on a Mercator Map
 
 Calcluate the airline distance based on mercator distance. This approximation formula is sufficiently accurate for our needs for distances of up to 600 km and 80° latitude (the error is never more than 5% even for extreme values).
 
 <a href="https://gist.github.com/oliverheilig/7027256">Source Code</a> / <a href="http://jsil.org/try/#7027256">Try it in JSIL</a>
 
-###Convert between "Coordinate Formats"
+####Convert between "Coordinate Formats"
 
 This snippet contains methods to transform between geographic (WGS84) coordinates and projected (Mercator) coordinates. Also contains methods to transform between the various representations of these formats used by <a href="http://xserver.ptvgroup.com/en-uk/home/">PTV</a> components.
 
@@ -64,7 +64,7 @@ http://rextester.com/WGC52360
 
 ##Java Snippets
 
-###Convert between "Coordinate Formats"
+####Convert between "Coordinate Formats"
 
 http://rextester.com/QEY56375
 
@@ -72,29 +72,29 @@ http://rextester.com/QEY56375
 
 Some code snippets in JavaScript, running directly in JSFiddle/JSBin. The snippets show some practices for PTV xServers in combination with 3rd-party JS-libs (jQuery, OL, Leaflet)
 
-###Calculate scales for zoom Levels
+####Calculate scales for zoom Levels
 
 http://jsfiddle.net/oliverheilig/jzv3r21r/
 
-###Accessing PTV xServer internet with the JSON API
+####Accessing PTV xServer internet with the JSON API
 
 Minimal access code to launch a request for PTV xServer internet.
 
 <a href="http://jsfiddle.net/oliverheilig/8Zby2/">Launch</a>
 
-###OpenLayers with xServer
+####OpenLayers with xServer
 
 Shows the setup of OpenLayers for use with PTV xServer internet.
 
 <a href="http://jsfiddle.net/oliverheilig/z65JB/">Launch</a>
 
-###OpenLayers/xServer boilerplate with 900913
+####OpenLayers/xServer boilerplate with 900913
 
 Shows the setup of OpenLayers for use with PTV xServer internet. This version uses "Google Mercator" rather than PTV_MERCATOR. So it should be easier to combine with 3rd-Party WMS.</p>
 
 <a href="http://jsfiddle.net/oliverheilig/9qVPv/">Launch</a>
 
-###Leaflet with xServer styles and layers
+####Leaflet with xServer styles and layers
 
 Some boilerplate code for building JavaScript fiddles with PTV xServer
 
@@ -106,13 +106,13 @@ Some boilerplate code for building JavaScript fiddles with PTV xServer Internet
 
 <a href="http://jsfiddle.net/oliverheilig/gL2HT/">Launch</a>
 
-###Leaflet PTV-Transform
+####Leaflet PTV-Transform
 
 Leaflet projections for PTV Spherical Mercator and PTV Smart Units
 
 <a href="http://jsfiddle.net/oliverheilig/g2TjX/">Launch</a>
 
-###xMap swipe
+####xMap swipe
 
 Shows how to compare different map providers using a "swipe" layer. On the left-hand side the map contains PTV map data, on the right-hand side it contains NOKIA map data. You can swipe between the two providers using the first slider. With the second slider you can fade-in Esri aerial imagery. The sample also shows how to "mesh-up" PTV maps with additional content.	
 			
