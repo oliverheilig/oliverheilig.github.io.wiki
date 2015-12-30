@@ -19,12 +19,6 @@ This page contains a selection of projects and code snippets i maintain on publi
 * [PoiLocator](https://github.com/oliverheilig/PoiLocator) - A tutorial that shows how to visualize and search points of interest with JavaScript and PTV xServer internet
 * [SpatialTutorial](https://github.com/oliverheilig/SpatialTutorial/wiki) - A tutorial that shows some practices to visualize, analyze and manipulate spatial data with PTV xServer and Leaflet
 
-##Java Snippets
-
-####Convert between "Coordinate Formats"
-
-http://rextester.com/QEY56375
-
 ##JS Snippets
 
 Some code snippets in JavaScript, running directly in JSFiddle/JSBin. The snippets show some practices for PTV xServers in combination with 3rd-party JS-libs (jQuery, OL, Leaflet)
