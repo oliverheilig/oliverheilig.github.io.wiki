@@ -1,9 +1,9 @@
-This site contains a selection of projects and code snippets i maintain on public repositiories. This is not intended to be some kind of "official"  site but rather a starting hub for myself. The projects listed have no common topic, but they're all somehow related to mapping/GIS or line-of-business applications.
+This site contains a selection of projects and code snippets i maintain on public repositiories. This is not intended to be some kind of "official"  site but rather a starting hub for myself. The projects listed have no common topic, but they're all somehow related to mapping, transport logistics and line-of-business applications.
 
 ##Repositories
 * [CodePlex](http://www.codeplex.com/site/users/view/HoytPollard) - my projects on CodePlex, Microsoft-centric.
-* [GitHub](https://github.com/oliverheilig) - my projects on GitHub, the cool stuff :)
-* [Blocks](http://bl.ocks.org/oliverheilig) - my blocks on Gist
+* [GitHub](https://github.com/oliverheilig) - my projects on GitHub, the cool stuff 
+* [Blocks](http://bl.ocks.org/oliverheilig) - my blocks on Gist, more cool stuff
 * [Blog](http://devblog.ptvgroup.com/author/oliverheilig/) - my code samples on the developer blog of my company.
 * Or ask your questions at the [xServer Forum](http://xserver.ptvgroup.com/forum/)
 
