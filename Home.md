@@ -18,3 +18,8 @@ This page contains a selection of projects and code snippets i maintain on publi
 ##Tutorials
 * [PoiLocator](https://github.com/oliverheilig/PoiLocator) - A tutorial that shows how to visualize and search points of interest with JavaScript and PTV xServer internet
 * [SpatialTutorial](https://github.com/oliverheilig/SpatialTutorial/wiki) - A tutorial that shows some practices to visualize, analyze and manipulate spatial data with PTV xServer and Leaflet
+
+##Code Snipptes
+* [C#](https://github.com/oliverheilig/oliverheilig.github.io/wiki/C%23-Snippets)
+* [Java](https://github.com/oliverheilig/oliverheilig.github.io/wiki/Java-Snippets)
+* [JavaScript](https://github.com/oliverheilig/oliverheilig.github.io/wiki/JavaScript-Snippets)
