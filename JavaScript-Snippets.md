@@ -4,8 +4,6 @@ Some code snippets in JavaScript, running directly in JSFiddle/JSBin. The snippe
 
 http://jsfiddle.net/oliverheilig/jzv3r21r/
 
-<a href="http://jsfiddle.net/oliverheilig/gL2HT/">Launch</a>
-
 #### Leaflet PTV-Transform
 
 Leaflet projections for PTV Spherical Mercator and PTV Smart Units
