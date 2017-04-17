@@ -9,8 +9,3 @@ http://jsfiddle.net/oliverheilig/jzv3r21r/
 Leaflet projections for PTV Spherical Mercator and PTV Smart Units
 
 <a href="http://jsfiddle.net/oliverheilig/g2TjX/">Launch</a>
-
-#### xMap swipe
-
-Shows how to compare different map providers using a "swipe" layer. On the left-hand side the map contains PTV map data, on the right-hand side it contains NOKIA map data. You can swipe between the two providers using the first slider. With the second slider you can fade-in Esri aerial imagery. The sample also shows how to "mesh-up" PTV maps with additional content.	
-		
