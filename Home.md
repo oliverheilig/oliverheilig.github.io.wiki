@@ -10,6 +10,7 @@ This page contains a selection of projects and code snippets i maintain on publi
 * [xserver.js](https://ptv-logistics.github.io/xserverjs/) - a bin of JavaScript samples for PTV xServer.
 * [xServer .NET bin](https://github.com/oliverheilig/xservernet-bin) - a collection of samples for [PTV xServer .NET](http://xserverinternet.azurewebsites.net/xserver.net/) that are (currently) not included in the SDK.
 * [Leaflet.NonTiledLayer](https://github.com/ptv-logistics/Leaflet.NonTiledLayer) - a Leaflet layer for non-tiled overlays. You can test it [here](http://ptv-logistics.github.io/Leaflet.NonTiledLayer/).
+* [leaflet-marker-booster](https://github.com/oliverheilig/leaflet-marker-booster) - boost performance and usability for the Leaflet CircleMarker.
 * [Leaflet-d3layer](https://github.com/oliverheilig/leaflet-d3layer) - Use D3 with Leaflet. You can test it [here](http://oliverheilig.github.io/leaflet-d3layer).
 * [SharpMap.Widgets](https://github.com/ptv-logistics/SharpMap.Widgets) - Build responsive map applications for web and desktop [Browser Demo](http://80.146.239.139/SharpMap.Widgets/)
 * [SpatialTutorial](https://github.com/ptv-logistics/SpatialTutorial/wiki) - A tutorial that shows some practices to visualize, analyze and manipulate spatial data with PTV xServer and Leaflet
