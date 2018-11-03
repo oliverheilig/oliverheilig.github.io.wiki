@@ -8,7 +8,7 @@ This page contains a selection of projects and code snippets i maintain on publi
 
 ## Projects
 * [xserver.js](https://ptv-logistics.github.io/xserverjs/) - a bin of JavaScript samples for PTV xServer.
-* [xserver.nete](https://github.com/ptv-logistics/xserver.net) - a map widget for WPF and Windows Forms.
+* [xserver.net](https://github.com/ptv-logistics/xserver.net) - a map widget for WPF and Windows Forms.
 * [Leaflet.NonTiledLayer](https://github.com/ptv-logistics/Leaflet.NonTiledLayer) - a Leaflet layer for non-tiled overlays. You can test it [here](http://ptv-logistics.github.io/Leaflet.NonTiledLayer/).
 * [leaflet-marker-booster](https://github.com/oliverheilig/leaflet-marker-booster) - boost performance and usability for the Leaflet CircleMarker.
 * [Leaflet-d3layer](https://github.com/oliverheilig/leaflet-d3layer) - Use D3 with Leaflet. You can test it [here](http://oliverheilig.github.io/leaflet-d3layer).
