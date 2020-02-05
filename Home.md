@@ -3,6 +3,7 @@ This page contains a selection of projects and code snippets i maintain on publi
 ## Repositories
 * [GitHub](https://github.com/oliverheilig) - my projects on GitHub
 * [Blocks](http://bl.ocks.org/oliverheilig) - my blocks on bl.ocks.org, the nerdy stuff
+* [Obsevable](https://observablehq.com/@oliverheilig) - my observable notebooks
 * [Blog](http://devblog.ptvgroup.com/author/oliverheilig/) - my code samples on the developer blog of my company.
 * Or ask your questions at the [xServer Forum](http://xserver.ptvgroup.com/forum/)
 
