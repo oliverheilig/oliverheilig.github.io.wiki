@@ -28,7 +28,7 @@ Clips a line string against a given rectangle. Based on the well known <a href="
 
 <a href="https://gist.github.com/oliverheilig/7717256">Source Code</a> / <a href="http://jsil.org/try/#7717256">Try it in JSIL</a>
 
-####Calculate the distance between points on a Mercator Map
+#### Calculate the distance between points on a Mercator Map
 
 Calcluate the airline distance based on mercator distance. This approximation formula is sufficiently accurate for our needs for distances of up to 600 km and 80° latitude (the error is never more than 5% even for extreme values).
 
