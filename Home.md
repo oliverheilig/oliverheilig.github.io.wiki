@@ -16,7 +16,7 @@ This page contains a selection of projects and code snippets i maintain on publi
 * [SharpMap.Widgets](https://github.com/ptv-logistics/SharpMap.Widgets) - Build responsive map applications for web and desktop [Browser Demo](http://80.146.239.139/SharpMap.Widgets/)
 * [SpatialTutorial](https://github.com/ptv-logistics/SpatialTutorial/wiki) - A tutorial that shows some practices to visualize, analyze and manipulate spatial data with PTV xServer and Leaflet
 * [LeafletPano](https://github.com/oliverheilig/LeafletPano) - a simple tile generator to slice large images into small tiles that can be rendered on mobile devices. You can watch some demo images [here](http://www.linda-carolina-heilig-photography.de/panoramas/).
-* [WorldQuiz](https://github.com/oliverheilig/WorldQuiz) - some geographic mini-games i coded for fun (and to evaluate the rendering-limits for mobile browsers). You can play it [here](http://oliverheilig.github.io/WorldQuiz/).
+* [WorldQuiz](https://github.com/oliverheilig/WorldQuiz) - some geographic mini-games i coded for fun (and to evaluate the rendering-limits for mobile browsers). You can play it [here](https://oliverheilig.github.io/WorldQuiz/).
 ### Deprecated
 * [scsf20xx](https://github.com/oliverheilig/scsf20xx) - a port of Microsoft's abandoned "Smart Client Software Factory" to the current VS releases.
 
