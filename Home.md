@@ -6,7 +6,7 @@ This page contains a selection of projects and code snippets i maintain on publi
 * [Observable](https://observablehq.com/@oliverheilig?tab=notebooks) - my observable notebooks
 * [JSFiddle](https://jsfiddle.net/user/oliverheilig) - my fiddles
 * [Blog](https://devblog.ptvgroup.com/author/oliverheilig/) - my code samples on the developer blog of my company.
-* aSK your questions at the [xServer Forum](http://xserver.ptvgroup.com/forum/)
+* Ask your questions at the [xServer Forum](http://xserver.ptvgroup.com/forum/)
 * Or [stackoverflow](https://stackoverflow.com/users/17573130/oliver-heilig)
 
 ## Projects
