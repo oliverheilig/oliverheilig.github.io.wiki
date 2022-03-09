@@ -6,7 +6,8 @@ This page contains a selection of projects and code snippets i maintain on publi
 * [Observable](https://observablehq.com/@oliverheilig?tab=notebooks) - my observable notebooks
 * [JSFiddle](https://jsfiddle.net/user/oliverheilig) - my fiddles
 * [Blog](https://devblog.ptvgroup.com/author/oliverheilig/) - my code samples on the developer blog of my company.
-* Or ask your questions at the [xServer Forum](http://xserver.ptvgroup.com/forum/)
+* aSK your questions at the [xServer Forum](http://xserver.ptvgroup.com/forum/)
+* Or [stackoverflow](https://stackoverflow.com/users/17573130/oliver-heilig)
 
 ## Projects
 * [xserver.js](https://ptv-logistics.github.io/xserverjs/) - a bin of JavaScript samples for PTV xServer.
