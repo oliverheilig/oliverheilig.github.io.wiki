@@ -17,8 +17,8 @@ This page contains a selection of projects and code snippets i maintain on publi
 * [Leaflet-d3layer](https://github.com/oliverheilig/leaflet-d3layer) - Use D3 with Leaflet.
 * [SharpMap.Widgets](https://github.com/ptv-logistics/SharpMap.Widgets) - Build responsive map applications for web and desktop.
 * [SpatialTutorial](https://github.com/ptv-logistics/SpatialTutorial/wiki) - A tutorial that shows some practices to visualize, analyze and manipulate spatial data with PTV xServer and Leaflet
-* [LeafletPano](https://github.com/oliverheilig/LeafletPano) - a simple tile generator to slice large images into small tiles that can be rendered on mobile devices. You can watch some demo images [here](http://www.linda-carolina-heilig-photography.de/panoramas/).
-* [WorldQuiz](https://github.com/oliverheilig/WorldQuiz) - some geographic mini-games i coded for fun (and to evaluate the rendering-limits for mobile browsers). You can play it [here](https://oliverheilig.github.io/WorldQuiz/).
+* [LeafletPano](https://github.com/oliverheilig/LeafletPano) - a simple tile generator to slice large images into small tiles that can be rendered on mobile devices. 
+* [WorldQuiz](https://github.com/oliverheilig/WorldQuiz) - some geographic mini-games i coded for fun (and to evaluate the rendering-limits for mobile browsers).
 ### Deprecated
 * [scsf20xx](https://github.com/oliverheilig/scsf20xx) - a port of Microsoft's abandoned "Smart Client Software Factory" to the current VS releases.
 
