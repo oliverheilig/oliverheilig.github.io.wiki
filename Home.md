@@ -2,7 +2,7 @@ This page contains a selection of projects and code snippets i maintain on publi
 
 ## Repositories
 * [GitHub](https://github.com/oliverheilig) - my projects on GitHub
-* [Blocks](http://bl.ocks.org/oliverheilig) - my blocks on bl.ocks.org, the nerdy stuff
+* [Blocks](https://blocks.roadtolarissa.com/oliverheilig) - my blocks, the nerdy stuff
 * [Observable](https://observablehq.com/@oliverheilig?tab=notebooks) - my observable notebooks
 * [JSFiddle](https://jsfiddle.net/user/oliverheilig) - my fiddles
 * [Blog](https://devblog.ptvgroup.com/author/oliverheilig/) - my code samples on the developer blog of my company.
