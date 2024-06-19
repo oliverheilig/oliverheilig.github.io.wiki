@@ -3,7 +3,7 @@ This page contains a selection of projects and code snippets i maintain on publi
 ## Repositories
 * [GitHub](https://github.com/oliverheilig) - my projects on GitHub
 * [Blocks](https://blocks.roadtolarissa.com/oliverheilig) - my blocks, the nerdy stuff
-* [Observable](https://observablehq.com/@oliverheilig?tab=notebooks) - my observable notebooks
+* [Observable](https://observablehq.com/@oliverheilig) - my observable notebooks
 * [JSFiddle](https://jsfiddle.net/user/oliverheilig) - my fiddles
 * [Blog](https://devblog.ptvgroup.com/author/oliverheilig/) - my code samples on the developer blog of my company.
 * Ask your questions at the [xServer Forum](http://xserver.ptvgroup.com/forum/)
